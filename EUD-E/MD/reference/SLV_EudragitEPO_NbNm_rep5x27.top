@@ -1,0 +1,18 @@
+
+[ defaults ]
+; nbfunc        comb-rule       gen-pairs       fudgeLJ fudgeQQ
+1               2               yes             0.5     0.8333333333
+
+; Include SLV_EudragitEPO_NbNm_rep5_GMX.itp topology
+
+#include "../all_atomtypes.itp"
+#include "../SLV_EudragitEPO_NbNm_rep5_GMX.itp"
+
+
+
+[ system ]
+ SLV_EudragitEPO_NbNm_rep5
+
+[ molecules ]
+; Compound        nmols
+ SLV_EudragitEPO_NbNm_rep5 27     

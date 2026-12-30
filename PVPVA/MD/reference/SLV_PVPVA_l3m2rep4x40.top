@@ -1,0 +1,18 @@
+
+[ defaults ]
+; nbfunc        comb-rule       gen-pairs       fudgeLJ fudgeQQ
+1               2               yes             0.5     0.8333333333
+
+; Include SLV_PVPVA_l3m2rep4_GMX.itp topology
+
+#include "../all_atomtypes.itp"
+#include "../SLV_PVPVA_l3m2rep4_GMX.itp"
+
+
+
+[ system ]
+ SLV_PVPVA_l3m2rep4
+
+[ molecules ]
+; Compound        nmols
+ SLV_PVPVA_l3m2rep4 40     

@@ -1,0 +1,18 @@
+
+[ defaults ]
+; nbfunc        comb-rule       gen-pairs       fudgeLJ fudgeQQ
+1               2               yes             0.5     0.8333333333
+
+; Include SLV_HPMC_4GlcUnit_ome7_hpo1_oh4_ch3cap_rep5_GMX.itp topology
+
+#include "../all_atomtypes.itp"
+#include "../SLV_HPMC_4GlcUnit_ome7_hpo1_oh4_ch3cap_rep5_GMX.itp"
+#include "../../../common/MD/SLT_tip3p_GMX.itp"
+
+[ system ]
+ SLV_HPMC_4GlcUnit_ome7_hpo1_oh4_ch3cap_rep5x21solvSLT_tip3px1
+
+[ molecules ]
+; Compound        nmols
+ SLV_HPMC_4GlcUnit_ome7_hpo1_oh4_ch3cap_rep5 21     
+SLT_tip3p 1

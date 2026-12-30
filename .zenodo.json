@@ -1,0 +1,51 @@
+{
+  "title": "Electronic notebook: free-energy analysis of water uptake in polymers for amorphous solid dispersions",
+  "description": "This repository contains the force-field parameters, the initial and equilibrated configurations of the MD simulations, and the input files for GROMACS and ERmod used in the work titled above.",
+  "creators": [
+    {
+      "name": "Fuhito Sonobe",
+      "affiliation": "Division of Chemical Engineering, Graduate School of Engineering Science, The University of Osaka, Japan",
+      "orcid": "0009-0001-3177-109X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Kazuo Yamada",
+      "orcid": "0009-0005-6608-1610",
+      "type": "Researcher",
+      "affiliation": "Division of Chemical Engineering, Graduate School of Engineering Science, The University of Osaka, Japan"
+    },
+    {
+      "name": "Hidekazu Kojima",
+      "orcid": "0009-0001-7716-9010",
+      "type": "Researcher",
+      "affiliation": "Division of Chemical Engineering, Graduate School of Engineering Science, The University of Osaka, Japan"
+    },
+    {
+      "name": "Nobuyuki Matubayasi",
+      "orcid": "0000-0001-7176-441X",
+      "type": "Researcher",
+      "affiliation": "Division of Chemical Engineering, Graduate School of Engineering Science, The University of Osaka, Japan"
+    }
+  ],
+  "keywords": [
+    "molecular dynamics",
+    "energy representation",
+    "solvation free energy",
+    "amorphous solid dispersion",
+    "hygroscopicity",
+    "water uptake"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/fsnbgit/WaterUptakeASDPolymers",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "access_right": "open",
+  "upload_type": "software"
+}
