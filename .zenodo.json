@@ -1,5 +1,5 @@
 {
-  "title": "Electronic notebook: free-energy analysis of water uptake in polymers for amorphous solid dispersions",
+  "title": "Free-Energy Analysis of Water Uptake in Polymers for Amorphous Solid Dispersions",
   "description": "This repository contains the force-field parameters, the initial and equilibrated configurations of the MD simulations, and the input files for GROMACS and ERmod used in the work titled above.",
   "creators": [
     {
